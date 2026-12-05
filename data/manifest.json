@@ -1,15 +1,15 @@
 {
- "data_version": "a874c9cc4ef5",
+ "data_version": "f22d7d43ed6a",
  "last_run": {
-  "duration_s": 23.1,
+  "duration_s": 23.9,
   "error": null,
   "fetch_errors": 0,
-  "finished_at": "2026-12-04T05:54:42+00:00",
+  "finished_at": "2026-12-05T14:17:27+00:00",
   "mode": "incremental",
-  "not_modified_skips": 8,
-  "partitions_changed": 13,
-  "row_delta": 44,
-  "started_at": "2026-12-04T05:54:19+00:00",
+  "not_modified_skips": 9,
+  "partitions_changed": 14,
+  "row_delta": 59,
+  "started_at": "2026-12-05T14:17:03+00:00",
   "status": "success",
   "warnings": []
  },
@@ -50,9 +50,9 @@
    "updated_at": "2026-09-26T21:53:19+00:00"
   },
   "curated/matches/league=E0/season=2627": {
-   "hash": "dd87bcb2d47b2109",
+   "hash": "edf2171173865de4",
    "rows": 380,
-   "updated_at": "2026-12-04T05:54:38+00:00"
+   "updated_at": "2026-12-05T14:17:22+00:00"
   },
   "curated/matches/league=F1/season=2324": {
    "hash": "7179de2c77e30f29",
@@ -120,9 +120,9 @@
    "updated_at": "2026-11-30T14:19:50+00:00"
   },
   "derived/backtest/league=E0": {
-   "hash": "f4e190cbb6b2e8e7",
-   "rows": 889,
-   "updated_at": "2026-12-04T05:54:39+00:00"
+   "hash": "24cb459fb67dddaf",
+   "rows": 890,
+   "updated_at": "2026-12-05T14:17:23+00:00"
   },
   "derived/backtest/league=F1": {
    "hash": "a84d310df078891e",
@@ -145,9 +145,9 @@
    "updated_at": "2026-11-30T14:19:48+00:00"
   },
   "derived/elo_history/league=E0": {
-   "hash": "e3e127b0dee08ca2",
-   "rows": 2538,
-   "updated_at": "2026-12-04T05:54:38+00:00"
+   "hash": "86f919e2dfecd5be",
+   "rows": 2540,
+   "updated_at": "2026-12-05T14:17:23+00:00"
   },
   "derived/elo_history/league=F1": {
    "hash": "3b5c06bd1d3f266e",
@@ -165,29 +165,29 @@
    "updated_at": "2026-12-04T05:54:39+00:00"
   },
   "derived/predictions/league=D1": {
-   "hash": "6ee675700b87fdbb",
-   "rows": 18,
-   "updated_at": "2026-12-04T05:54:40+00:00"
+   "hash": "4705bb442d817c31",
+   "rows": 27,
+   "updated_at": "2026-12-05T14:17:25+00:00"
   },
   "derived/predictions/league=E0": {
-   "hash": "791d0942ddd17c4f",
-   "rows": 20,
-   "updated_at": "2026-12-04T05:54:38+00:00"
+   "hash": "d4dd9e67a33e9fc1",
+   "rows": 30,
+   "updated_at": "2026-12-05T14:17:23+00:00"
   },
   "derived/predictions/league=F1": {
-   "hash": "be3886b816ffdb75",
+   "hash": "2478b9f687cdd51f",
    "rows": 18,
-   "updated_at": "2026-12-04T05:54:41+00:00"
+   "updated_at": "2026-12-05T14:17:27+00:00"
   },
   "derived/predictions/league=I1": {
-   "hash": "2fb24c7743c4b222",
+   "hash": "f2bb6c1038579795",
    "rows": 20,
-   "updated_at": "2026-12-04T05:54:41+00:00"
+   "updated_at": "2026-12-05T14:17:26+00:00"
   },
   "derived/predictions/league=SP1": {
-   "hash": "a516a5aed7b45f25",
+   "hash": "68a527f279a15c69",
    "rows": 20,
-   "updated_at": "2026-12-04T05:54:39+00:00"
+   "updated_at": "2026-12-05T14:17:24+00:00"
   },
   "derived/sb_player_match/competition_id=11/season_id=27": {
    "hash": "9b8badb448d2c3c9",
@@ -249,15 +249,30 @@
    "rows": 754,
    "updated_at": "2026-09-26T23:00:46+00:00"
   },
+  "raw/fduk_fixtures/league=D1": {
+   "hash": "eda819fb5ca26a3f",
+   "rows": 9,
+   "updated_at": "2026-12-05T14:17:20+00:00"
+  },
   "raw/fduk_fixtures/league=E0": {
-   "hash": "a4644bcb4260a53f",
+   "hash": "debc970f1a19ff68",
    "rows": 10,
-   "updated_at": "2026-12-01T23:48:16+00:00"
+   "updated_at": "2026-12-05T14:17:20+00:00"
+  },
+  "raw/fduk_fixtures/league=F1": {
+   "hash": "f9aa2279f09e4db6",
+   "rows": 9,
+   "updated_at": "2026-12-05T14:17:20+00:00"
+  },
+  "raw/fduk_fixtures/league=I1": {
+   "hash": "ac39d2781cbf2c1d",
+   "rows": 10,
+   "updated_at": "2026-12-05T14:17:20+00:00"
   },
   "raw/fduk_fixtures/league=SP1": {
-   "hash": "7df8020349a116b5",
-   "rows": 2,
-   "updated_at": "2026-12-01T23:48:16+00:00"
+   "hash": "461f760617b12373",
+   "rows": 10,
+   "updated_at": "2026-12-05T14:17:20+00:00"
   },
   "raw/fduk_matches/league=D1/season=2324": {
    "hash": "ebc266d1db083e65",
@@ -295,9 +310,9 @@
    "updated_at": "2026-09-26T21:52:33+00:00"
   },
   "raw/fduk_matches/league=E0/season=2627": {
-   "hash": "e943150595d73f80",
-   "rows": 129,
-   "updated_at": "2026-12-04T05:54:21+00:00"
+   "hash": "3891c97d84d2e3e7",
+   "rows": 130,
+   "updated_at": "2026-12-05T14:17:05+00:00"
   },
   "raw/fduk_matches/league=F1/season=2324": {
    "hash": "9ee780e6324acc11",
@@ -406,6 +421,19 @@
   }
  },
  "runs": [
+  {
+   "duration_s": 23.9,
+   "error": null,
+   "fetch_errors": 0,
+   "finished_at": "2026-12-05T14:17:27+00:00",
+   "mode": "incremental",
+   "not_modified_skips": 9,
+   "partitions_changed": 14,
+   "row_delta": 59,
+   "started_at": "2026-12-05T14:17:03+00:00",
+   "status": "success",
+   "warnings": []
+  },
   {
    "duration_s": 23.1,
    "error": null,
@@ -788,19 +816,6 @@
    "started_at": "2026-11-14T12:08:41+00:00",
    "status": "success",
    "warnings": []
-  },
-  {
-   "duration_s": 27.0,
-   "error": null,
-   "fetch_errors": 0,
-   "finished_at": "2026-11-13T13:05:03+00:00",
-   "mode": "incremental",
-   "not_modified_skips": 10,
-   "partitions_changed": 10,
-   "row_delta": 2,
-   "started_at": "2026-11-13T13:04:36+00:00",
-   "status": "success",
-   "warnings": []
   }
  ],
  "schema_version": 1,
@@ -828,7 +843,7 @@
     "rows": 306
    },
    "D1/2627": {
-    "checked_at": "2026-12-04T05:54:26+00:00",
+    "checked_at": "2026-12-05T14:17:11+00:00",
     "etag": "\"b9df-6617a905c213c\"",
     "last_modified": "Mon, 30 Nov 2026 08:54:56 GMT",
     "max_date": "2026-11-29",
@@ -856,11 +871,11 @@
     "rows": 380
    },
    "E0/2627": {
-    "checked_at": "2026-12-04T05:54:21+00:00",
-    "etag": "\"f703-661b8e3711cfe\"",
-    "last_modified": "Thu, 03 Dec 2026 11:16:17 GMT",
-    "max_date": "2026-12-02",
-    "rows": 129
+    "checked_at": "2026-12-05T14:17:05+00:00",
+    "etag": "\"f8e0-661ce1728a0ba\"",
+    "last_modified": "Fri, 04 Dec 2026 12:33:59 GMT",
+    "max_date": "2026-12-03",
+    "rows": 130
    },
    "F1/2324": {
     "checked_at": "2026-11-30T14:19:25+00:00",
@@ -884,7 +899,7 @@
     "rows": 306
    },
    "F1/2627": {
-    "checked_at": "2026-12-04T05:54:32+00:00",
+    "checked_at": "2026-12-05T14:17:17+00:00",
     "etag": "\"c94c-6617a9060e409\"",
     "last_modified": "Mon, 30 Nov 2026 08:54:56 GMT",
     "max_date": "2026-11-29",
@@ -912,7 +927,7 @@
     "rows": 380
    },
    "I1/2627": {
-    "checked_at": "2026-12-04T05:54:29+00:00",
+    "checked_at": "2026-12-05T14:17:14+00:00",
     "etag": "\"f10f-6618eff08872b\"",
     "last_modified": "Tue, 01 Dec 2026 09:17:32 GMT",
     "max_date": "2026-11-30",
@@ -940,7 +955,7 @@
     "rows": 380
    },
    "SP1/2627": {
-    "checked_at": "2026-12-04T05:54:23+00:00",
+    "checked_at": "2026-12-05T14:17:08+00:00",
     "etag": "\"10665-661b8e377666e\"",
     "last_modified": "Thu, 03 Dec 2026 11:16:18 GMT",
     "max_date": "2026-12-02",
@@ -949,27 +964,27 @@
   },
   "openfootball": {
    "D1/2627": {
-    "checked_at": "2026-12-04T05:54:37+00:00",
+    "checked_at": "2026-12-05T14:17:21+00:00",
     "etag": "W/\"e3c37a48521a67a03d30cd6b11262435f51c21af7b5c3c1b440a3bf9d0cd94c1\"",
     "rows": 306
    },
    "E0/2627": {
-    "checked_at": "2026-12-04T05:54:36+00:00",
+    "checked_at": "2026-12-05T14:17:20+00:00",
     "etag": "W/\"1411049c91723e4d139a30869da97044a30226b4629384a7c8efd4e7cf5d8454\"",
     "rows": 380
    },
    "F1/2627": {
-    "checked_at": "2026-12-04T05:54:38+00:00",
+    "checked_at": "2026-12-05T14:17:22+00:00",
     "etag": "W/\"65068859b88ed59c9c752c6620347981922abc4ea6ec331f95581084458263c8\"",
     "rows": 306
    },
    "I1/2627": {
-    "checked_at": "2026-12-04T05:54:37+00:00",
+    "checked_at": "2026-12-05T14:17:22+00:00",
     "etag": "W/\"e5c3ae4bc0103a4de36ca76c2b681f3cf5fae75501fecddc288213a71ee4b262\"",
     "rows": 380
    },
    "SP1/2627": {
-    "checked_at": "2026-12-04T05:54:36+00:00",
+    "checked_at": "2026-12-05T14:17:21+00:00",
     "etag": "W/\"840ace43fd494d209a0ffebb9267d5317107cd91250ae5429976090fc083f165\"",
     "rows": 380
    }
