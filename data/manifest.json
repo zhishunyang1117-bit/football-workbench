@@ -1,19 +1,17 @@
 {
  "data_version": "30e2a874067d",
  "last_run": {
-  "duration_s": 104.8,
+  "duration_s": 25.3,
   "error": null,
   "fetch_errors": 0,
-  "finished_at": "2026-12-07T14:08:12+00:00",
-  "mode": "full",
-  "not_modified_skips": 0,
-  "partitions_changed": 10,
+  "finished_at": "2026-12-07T16:56:18+00:00",
+  "mode": "incremental",
+  "not_modified_skips": 10,
+  "partitions_changed": 0,
   "row_delta": 0,
-  "started_at": "2026-12-07T14:06:28+00:00",
+  "started_at": "2026-12-07T16:55:52+00:00",
   "status": "success",
-  "warnings": [
-   "D1: 回测中 1 场 Dixon-Coles 预测因数值问题跳过（不影响其余样本）"
-  ]
+  "warnings": []
  },
  "partitions": {
   "curated/matches/league=D1/season=2324": {
@@ -424,6 +422,19 @@
  },
  "runs": [
   {
+   "duration_s": 25.3,
+   "error": null,
+   "fetch_errors": 0,
+   "finished_at": "2026-12-07T16:56:18+00:00",
+   "mode": "incremental",
+   "not_modified_skips": 10,
+   "partitions_changed": 0,
+   "row_delta": 0,
+   "started_at": "2026-12-07T16:55:52+00:00",
+   "status": "success",
+   "warnings": []
+  },
+  {
    "duration_s": 104.8,
    "error": null,
    "fetch_errors": 0,
@@ -805,21 +816,6 @@
    "started_at": "2026-11-16T13:35:44+00:00",
    "status": "success",
    "warnings": []
-  },
-  {
-   "duration_s": 88.5,
-   "error": null,
-   "fetch_errors": 0,
-   "finished_at": "2026-11-16T11:59:46+00:00",
-   "mode": "full",
-   "not_modified_skips": 0,
-   "partitions_changed": 0,
-   "row_delta": 0,
-   "started_at": "2026-11-16T11:58:18+00:00",
-   "status": "success",
-   "warnings": [
-    "D1: 回测中 1 场 Dixon-Coles 预测因数值问题跳过（不影响其余样本）"
-   ]
   }
  ],
  "schema_version": 1,
@@ -847,7 +843,7 @@
     "rows": 306
    },
    "D1/2627": {
-    "checked_at": "2026-12-07T14:07:02+00:00",
+    "checked_at": "2026-12-07T16:56:00+00:00",
     "etag": "\"b9df-6617a905c213c\"",
     "last_modified": "Mon, 30 Nov 2026 08:54:56 GMT",
     "max_date": "2026-11-29",
@@ -875,7 +871,7 @@
     "rows": 380
    },
    "E0/2627": {
-    "checked_at": "2026-12-07T14:06:38+00:00",
+    "checked_at": "2026-12-07T16:55:54+00:00",
     "etag": "\"f8e0-661ce1728a0ba\"",
     "last_modified": "Fri, 04 Dec 2026 12:33:59 GMT",
     "max_date": "2026-12-03",
@@ -903,7 +899,7 @@
     "rows": 306
    },
    "F1/2627": {
-    "checked_at": "2026-12-07T14:07:26+00:00",
+    "checked_at": "2026-12-07T16:56:06+00:00",
     "etag": "\"c94c-6617a9060e409\"",
     "last_modified": "Mon, 30 Nov 2026 08:54:56 GMT",
     "max_date": "2026-11-29",
@@ -931,7 +927,7 @@
     "rows": 380
    },
    "I1/2627": {
-    "checked_at": "2026-12-07T14:07:14+00:00",
+    "checked_at": "2026-12-07T16:56:03+00:00",
     "etag": "\"f10f-6618eff08872b\"",
     "last_modified": "Tue, 01 Dec 2026 09:17:32 GMT",
     "max_date": "2026-11-30",
@@ -959,7 +955,7 @@
     "rows": 380
    },
    "SP1/2627": {
-    "checked_at": "2026-12-07T14:06:50+00:00",
+    "checked_at": "2026-12-07T16:55:57+00:00",
     "etag": "\"10665-661b8e377666e\"",
     "last_modified": "Thu, 03 Dec 2026 11:16:18 GMT",
     "max_date": "2026-12-02",
@@ -968,27 +964,27 @@
   },
   "openfootball": {
    "D1/2627": {
-    "checked_at": "2026-12-07T14:07:30+00:00",
+    "checked_at": "2026-12-07T16:56:10+00:00",
     "etag": "W/\"e3c37a48521a67a03d30cd6b11262435f51c21af7b5c3c1b440a3bf9d0cd94c1\"",
     "rows": 306
    },
    "E0/2627": {
-    "checked_at": "2026-12-07T14:07:29+00:00",
+    "checked_at": "2026-12-07T16:56:09+00:00",
     "etag": "W/\"1411049c91723e4d139a30869da97044a30226b4629384a7c8efd4e7cf5d8454\"",
     "rows": 380
    },
    "F1/2627": {
-    "checked_at": "2026-12-07T14:07:31+00:00",
+    "checked_at": "2026-12-07T16:56:11+00:00",
     "etag": "W/\"65068859b88ed59c9c752c6620347981922abc4ea6ec331f95581084458263c8\"",
     "rows": 306
    },
    "I1/2627": {
-    "checked_at": "2026-12-07T14:07:31+00:00",
+    "checked_at": "2026-12-07T16:56:11+00:00",
     "etag": "W/\"e5c3ae4bc0103a4de36ca76c2b681f3cf5fae75501fecddc288213a71ee4b262\"",
     "rows": 380
    },
    "SP1/2627": {
-    "checked_at": "2026-12-07T14:07:30+00:00",
+    "checked_at": "2026-12-07T16:56:10+00:00",
     "etag": "W/\"840ace43fd494d209a0ffebb9267d5317107cd91250ae5429976090fc083f165\"",
     "rows": 380
    }
