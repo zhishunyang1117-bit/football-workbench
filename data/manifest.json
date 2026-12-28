@@ -1,17 +1,19 @@
 {
  "data_version": "6cc4f2003014",
  "last_run": {
-  "duration_s": 25.4,
+  "duration_s": 94.1,
   "error": null,
   "fetch_errors": 0,
-  "finished_at": "2026-12-28T02:25:10+00:00",
-  "mode": "incremental",
-  "not_modified_skips": 10,
-  "partitions_changed": 5,
-  "row_delta": -3,
-  "started_at": "2026-12-28T02:24:45+00:00",
+  "finished_at": "2026-12-28T12:19:18+00:00",
+  "mode": "full",
+  "not_modified_skips": 0,
+  "partitions_changed": 0,
+  "row_delta": 0,
+  "started_at": "2026-12-28T12:17:44+00:00",
   "status": "success",
-  "warnings": []
+  "warnings": [
+   "D1: 回测中 1 场 Dixon-Coles 预测因数值问题跳过（不影响其余样本）"
+  ]
  },
  "partitions": {
   "curated/matches/league=D1/season=2324": {
@@ -402,6 +404,21 @@
  },
  "runs": [
   {
+   "duration_s": 94.1,
+   "error": null,
+   "fetch_errors": 0,
+   "finished_at": "2026-12-28T12:19:18+00:00",
+   "mode": "full",
+   "not_modified_skips": 0,
+   "partitions_changed": 0,
+   "row_delta": 0,
+   "started_at": "2026-12-28T12:17:44+00:00",
+   "status": "success",
+   "warnings": [
+    "D1: 回测中 1 场 Dixon-Coles 预测因数值问题跳过（不影响其余样本）"
+   ]
+  },
+  {
    "duration_s": 25.4,
    "error": null,
    "fetch_errors": 0,
@@ -781,161 +798,146 @@
    "started_at": "2026-12-07T16:55:52+00:00",
    "status": "success",
    "warnings": []
-  },
-  {
-   "duration_s": 104.8,
-   "error": null,
-   "fetch_errors": 0,
-   "finished_at": "2026-12-07T14:08:12+00:00",
-   "mode": "full",
-   "not_modified_skips": 0,
-   "partitions_changed": 10,
-   "row_delta": 0,
-   "started_at": "2026-12-07T14:06:28+00:00",
-   "status": "success",
-   "warnings": [
-    "D1: 回测中 1 场 Dixon-Coles 预测因数值问题跳过（不影响其余样本）"
-   ]
   }
  ],
  "schema_version": 1,
  "watermarks": {
   "football_data_uk": {
    "D1/2324": {
-    "checked_at": "2026-12-21T11:07:12+00:00",
+    "checked_at": "2026-12-28T12:18:09+00:00",
     "etag": "\"21291-618d602825ed6\"",
     "last_modified": "Sun, 19 May 2024 22:21:44 GMT",
     "max_date": "2024-05-18",
     "rows": 306
    },
    "D1/2425": {
-    "checked_at": "2026-12-21T11:07:15+00:00",
+    "checked_at": "2026-12-28T12:18:12+00:00",
     "etag": "\"262fe-63597db46eb3b\"",
     "last_modified": "Tue, 20 May 2025 21:23:15 GMT",
     "max_date": "2025-05-17",
     "rows": 306
    },
    "D1/2526": {
-    "checked_at": "2026-12-21T11:07:18+00:00",
+    "checked_at": "2026-12-28T12:18:15+00:00",
     "etag": "\"270c8-65227fda1a8f6\"",
     "last_modified": "Tue, 19 May 2026 09:06:12 GMT",
     "max_date": "2026-05-16",
     "rows": 306
    },
    "D1/2627": {
-    "checked_at": "2026-12-28T02:24:52+00:00",
+    "checked_at": "2026-12-28T12:18:18+00:00",
     "etag": "\"ebb8-6632d11e4706f\"",
     "last_modified": "Mon, 21 Dec 2026 23:18:05 GMT",
     "max_date": "2026-12-20",
     "rows": 126
    },
    "E0/2324": {
-    "checked_at": "2026-12-21T11:06:48+00:00",
+    "checked_at": "2026-12-28T12:17:45+00:00",
     "etag": "\"2a0a4-618d602756e46\"",
     "last_modified": "Sun, 19 May 2024 22:21:43 GMT",
     "max_date": "2024-05-19",
     "rows": 380
    },
    "E0/2425": {
-    "checked_at": "2026-12-21T11:06:51+00:00",
+    "checked_at": "2026-12-28T12:17:48+00:00",
     "etag": "\"301f6-635fd86ddf171\"",
     "last_modified": "Sun, 25 May 2025 22:41:05 GMT",
     "max_date": "2025-05-25",
     "rows": 380
    },
    "E0/2526": {
-    "checked_at": "2026-12-21T11:06:54+00:00",
+    "checked_at": "2026-12-28T12:17:51+00:00",
     "etag": "\"31aae-652a8ffeb13c4\"",
     "last_modified": "Mon, 25 May 2026 19:01:01 GMT",
     "max_date": "2026-05-24",
     "rows": 380
    },
    "E0/2627": {
-    "checked_at": "2026-12-28T02:24:46+00:00",
+    "checked_at": "2026-12-28T12:17:54+00:00",
     "etag": "\"131a1-6632d11d7dd8d\"",
     "last_modified": "Mon, 21 Dec 2026 23:18:04 GMT",
     "max_date": "2026-12-21",
     "rows": 160
    },
    "F1/2324": {
-    "checked_at": "2026-12-21T11:07:36+00:00",
+    "checked_at": "2026-12-28T12:18:33+00:00",
     "etag": "\"20f58-618d6028f8de6\"",
     "last_modified": "Sun, 19 May 2024 22:21:45 GMT",
     "max_date": "2024-05-19",
     "rows": 306
    },
    "F1/2425": {
-    "checked_at": "2026-12-21T11:07:39+00:00",
+    "checked_at": "2026-12-28T12:18:36+00:00",
     "etag": "\"25c4f-63597db564ce3\"",
     "last_modified": "Tue, 20 May 2025 21:23:16 GMT",
     "max_date": "2025-05-17",
     "rows": 306
    },
    "F1/2526": {
-    "checked_at": "2026-12-21T11:07:42+00:00",
+    "checked_at": "2026-12-28T12:18:39+00:00",
     "etag": "\"26b07-654d4bbb29aed\"",
     "last_modified": "Mon, 22 Jun 2026 10:01:59 GMT",
     "max_date": "2026-05-17",
     "rows": 306
    },
    "F1/2627": {
-    "checked_at": "2026-12-28T02:24:58+00:00",
+    "checked_at": "2026-12-28T12:18:42+00:00",
     "etag": "\"ea5f-6629fd20f9868\"",
     "last_modified": "Mon, 14 Dec 2026 22:47:03 GMT",
     "max_date": "2026-12-13",
     "rows": 126
    },
    "I1/2324": {
-    "checked_at": "2026-12-21T11:07:24+00:00",
+    "checked_at": "2026-12-28T12:18:21+00:00",
     "etag": "\"28c67-619eebaaf51cf\"",
     "last_modified": "Sun, 02 Jun 2024 21:16:25 GMT",
     "max_date": "2024-06-02",
     "rows": 380
    },
    "I1/2425": {
-    "checked_at": "2026-12-21T11:07:27+00:00",
+    "checked_at": "2026-12-28T12:18:24+00:00",
     "etag": "\"2ecea-635fd86ef183d\"",
     "last_modified": "Sun, 25 May 2025 22:41:07 GMT",
     "max_date": "2025-05-25",
     "rows": 380
    },
    "I1/2526": {
-    "checked_at": "2026-12-21T11:07:30+00:00",
+    "checked_at": "2026-12-28T12:18:27+00:00",
     "etag": "\"2fe79-652a8fffc59bd\"",
     "last_modified": "Mon, 25 May 2026 19:01:02 GMT",
     "max_date": "2026-05-24",
     "rows": 380
    },
    "I1/2627": {
-    "checked_at": "2026-12-28T02:24:55+00:00",
+    "checked_at": "2026-12-28T12:18:30+00:00",
     "etag": "\"12848-6632d11e11506\"",
     "last_modified": "Mon, 21 Dec 2026 23:18:04 GMT",
     "max_date": "2026-12-20",
     "rows": 160
    },
    "SP1/2324": {
-    "checked_at": "2026-12-21T11:07:00+00:00",
+    "checked_at": "2026-12-28T12:17:57+00:00",
     "etag": "\"290e4-6196c2c00bb03\"",
     "last_modified": "Mon, 27 May 2024 09:30:45 GMT",
     "max_date": "2024-05-26",
     "rows": 380
    },
    "SP1/2425": {
-    "checked_at": "2026-12-21T11:07:03+00:00",
+    "checked_at": "2026-12-28T12:18:00+00:00",
     "etag": "\"2f15f-635fd86e4f663\"",
     "last_modified": "Sun, 25 May 2025 22:41:06 GMT",
     "max_date": "2025-05-25",
     "rows": 380
    },
    "SP1/2526": {
-    "checked_at": "2026-12-21T11:07:06+00:00",
+    "checked_at": "2026-12-28T12:18:03+00:00",
     "etag": "\"30415-652a8fff88158\"",
     "last_modified": "Mon, 25 May 2026 19:01:02 GMT",
     "max_date": "2026-05-24",
     "rows": 380
    },
    "SP1/2627": {
-    "checked_at": "2026-12-28T02:24:49+00:00",
+    "checked_at": "2026-12-28T12:18:06+00:00",
     "etag": "\"13f59-6632d11e2da2a\"",
     "last_modified": "Mon, 21 Dec 2026 23:18:05 GMT",
     "max_date": "2026-12-21",
@@ -944,27 +946,27 @@
   },
   "openfootball": {
    "D1/2627": {
-    "checked_at": "2026-12-28T02:25:02+00:00",
+    "checked_at": "2026-12-28T12:18:46+00:00",
     "etag": "W/\"e3c37a48521a67a03d30cd6b11262435f51c21af7b5c3c1b440a3bf9d0cd94c1\"",
     "rows": 306
    },
    "E0/2627": {
-    "checked_at": "2026-12-28T02:25:01+00:00",
+    "checked_at": "2026-12-28T12:18:45+00:00",
     "etag": "W/\"1411049c91723e4d139a30869da97044a30226b4629384a7c8efd4e7cf5d8454\"",
     "rows": 380
    },
    "F1/2627": {
-    "checked_at": "2026-12-28T02:25:03+00:00",
+    "checked_at": "2026-12-28T12:18:47+00:00",
     "etag": "W/\"65068859b88ed59c9c752c6620347981922abc4ea6ec331f95581084458263c8\"",
     "rows": 306
    },
    "I1/2627": {
-    "checked_at": "2026-12-28T02:25:02+00:00",
+    "checked_at": "2026-12-28T12:18:46+00:00",
     "etag": "W/\"e5c3ae4bc0103a4de36ca76c2b681f3cf5fae75501fecddc288213a71ee4b262\"",
     "rows": 380
    },
    "SP1/2627": {
-    "checked_at": "2026-12-28T02:25:01+00:00",
+    "checked_at": "2026-12-28T12:18:45+00:00",
     "etag": "W/\"840ace43fd494d209a0ffebb9267d5317107cd91250ae5429976090fc083f165\"",
     "rows": 380
    }
